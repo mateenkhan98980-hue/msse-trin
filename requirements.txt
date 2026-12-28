@@ -1,0 +1,14 @@
+datasets
+huggingface_hub
+tokenizers
+transformers
+ftfy
+orjson
+tqdm
+lingua-language-detector
+trafilatura
+beautifulsoup4
+lxml
+zstandard
+psutil
+numpy
