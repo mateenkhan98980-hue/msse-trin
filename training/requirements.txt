@@ -1,0 +1,8 @@
+torch
+numpy
+safetensors
+tokenizers
+pyarrow
+huggingface_hub
+google-api-python-client
+gdown
